@@ -1,0 +1,16 @@
+# ignore
+*.log
+*.tmp
+*.bak
+*.class
+node_modules/
+build/
+dist/
+.vscode/
+.idea/
+secret.txt
+/TODO
+doc/*.txt
+doc/**/*.pdf
+*.a
+!lib.a
